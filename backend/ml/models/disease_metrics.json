@@ -1,0 +1,59 @@
+{
+  "task": "disease_risk_classification",
+  "algorithm": "RandomForestClassifier",
+  "n_samples": 6480,
+  "n_train": 5184,
+  "n_test": 1296,
+  "accuracy": 0.7993827160493827,
+  "precision_weighted": 0.806451646631387,
+  "recall_weighted": 0.7993827160493827,
+  "f1_weighted": 0.8010244235777592,
+  "roc_auc_weighted_ovr": 0.9287685715359921,
+  "per_class": {
+    "CRITICAL": {
+      "precision": 0.6,
+      "recall": 0.3157894736842105,
+      "f1-score": 0.41379310344827586,
+      "support": 19.0
+    },
+    "HIGH": {
+      "precision": 0.6149732620320856,
+      "recall": 0.7666666666666667,
+      "f1-score": 0.6824925816023739,
+      "support": 150.0
+    },
+    "LOW": {
+      "precision": 0.9104258443465492,
+      "recall": 0.8683473389355743,
+      "f1-score": 0.8888888888888888,
+      "support": 714.0
+    },
+    "MODERATE": {
+      "precision": 0.7057416267942583,
+      "recall": 0.7142857142857143,
+      "f1-score": 0.7099879663056559,
+      "support": 413.0
+    },
+    "accuracy": 0.7993827160493827,
+    "macro avg": {
+      "precision": 0.7077851832932233,
+      "recall": 0.6662722983930415,
+      "f1-score": 0.6737906350612985,
+      "support": 1296.0
+    },
+    "weighted avg": {
+      "precision": 0.806451646631387,
+      "recall": 0.7993827160493827,
+      "f1-score": 0.8010244235777592,
+      "support": 1296.0
+    }
+  },
+  "classes": [
+    "CRITICAL",
+    "HIGH",
+    "LOW",
+    "MODERATE"
+  ],
+  "evaluation_note": "Evaluation performed on synthetic demonstration data.",
+  "trained_at": "2026-08-29T15:51:51+00:00"
+}

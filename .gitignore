@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.db
+*.db-journal
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+*.local
+
+# Environment (keep examples)
+.env
+!.env.example
+frontend/.env
+!frontend/.env.example
+
+# ML artefacts that are large (models are committed if small)
+*.pkl
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Uploads
+backend/uploads/
+data/uploads/
+
+# Logs
+*.log

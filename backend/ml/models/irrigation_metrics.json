@@ -1,0 +1,13 @@
+{
+  "task": "irrigation_requirement_regression",
+  "algorithm": "RandomForestRegressor",
+  "unit": "mm",
+  "n_samples": 6480,
+  "n_train": 5184,
+  "n_test": 1296,
+  "mae": 1.3114550338802153,
+  "rmse": 1.6660323652452584,
+  "r2": 0.7959427795217138,
+  "evaluation_note": "Evaluation performed on synthetic demonstration data.",
+  "trained_at": "2026-08-29T15:51:52+00:00"
+}

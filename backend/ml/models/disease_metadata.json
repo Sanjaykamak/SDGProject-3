@@ -1,0 +1,113 @@
+{
+  "name": "disease_model",
+  "features": [
+    "crop",
+    "crop_age_days",
+    "temperature",
+    "humidity",
+    "rainfall",
+    "soil_moisture",
+    "soil_ph",
+    "soil_nitrogen",
+    "soil_phosphorus",
+    "soil_potassium",
+    "pest_pressure"
+  ],
+  "categorical": [
+    "crop"
+  ],
+  "numeric": [
+    "crop_age_days",
+    "temperature",
+    "humidity",
+    "rainfall",
+    "soil_moisture",
+    "soil_ph",
+    "soil_nitrogen",
+    "soil_phosphorus",
+    "soil_potassium",
+    "pest_pressure"
+  ],
+  "target": "disease_risk",
+  "risk_levels": [
+    "LOW",
+    "MODERATE",
+    "HIGH",
+    "CRITICAL"
+  ],
+  "feature_importances_top": [
+    {
+      "feature": "num__humidity",
+      "importance": 0.2977625612271377
+    },
+    {
+      "feature": "num__rainfall",
+      "importance": 0.14388717755783312
+    },
+    {
+      "feature": "num__soil_moisture",
+      "importance": 0.1390023889693253
+    },
+    {
+      "feature": "num__temperature",
+      "importance": 0.08716726859657267
+    },
+    {
+      "feature": "num__pest_pressure",
+      "importance": 0.08665886592915797
+    },
+    {
+      "feature": "num__soil_nitrogen",
+      "importance": 0.05225678595585023
+    },
+    {
+      "feature": "num__soil_potassium",
+      "importance": 0.04870271672157185
+    },
+    {
+      "feature": "num__soil_phosphorus",
+      "importance": 0.045458991807256585
+    },
+    {
+      "feature": "num__crop_age_days",
+      "importance": 0.03320828012397188
+    },
+    {
+      "feature": "num__soil_ph",
+      "importance": 0.0287687874299553
+    },
+    {
+      "feature": "cat__crop_Rice",
+      "importance": 0.009743895746642684
+    },
+    {
+      "feature": "cat__crop_Cotton",
+      "importance": 0.009057710993956657
+    },
+    {
+      "feature": "cat__crop_Tomato",
+      "importance": 0.006576404587946828
+    },
+    {
+      "feature": "cat__crop_Sugarcane",
+      "importance": 0.004084952437174677
+    },
+    {
+      "feature": "cat__crop_Maize",
+      "importance": 0.0037855402116667354
+    },
+    {
+      "feature": "cat__crop_Chilli",
+      "importance": 0.001984004936760988
+    },
+    {
+      "feature": "cat__crop_Wheat",
+      "importance": 0.0009606357492283492
+    },
+    {
+      "feature": "cat__crop_Groundnut",
+      "importance": 0.0009330310179906224
+    }
+  ],
+  "disclaimer": "Disease RISK model. Does not diagnose a biological disease."
+}

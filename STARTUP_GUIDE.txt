@@ -1,0 +1,103 @@
+AI CropGuard — STARTUP GUIDE
+============================
+
+Project: AI CropGuard
+These ports are fixed. Do not change them. Do not rely on automatic port switching.
+
+--------------------------------------------------------------------
+FIXED URLS
+--------------------------------------------------------------------
+
+AI CropGuard Frontend:
+http://localhost:5175
+
+AI CropGuard Backend:
+http://127.0.0.1:8002
+
+AI CropGuard Swagger:
+http://127.0.0.1:8002/docs
+
+Frontend API base URL:
+http://127.0.0.1:8002
+
+CORS allowed origin:
+http://localhost:5175
+
+--------------------------------------------------------------------
+QUICK START (Windows)
+--------------------------------------------------------------------
+
+1. Double-click start_backend.bat
+2. Double-click start_frontend.bat
+3. Open http://localhost:5175
+
+--------------------------------------------------------------------
+BACKEND STARTUP COMMAND
+--------------------------------------------------------------------
+
+cd backend
+python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8002
+
+If the project virtual environment already exists, use:
+
+cd backend
+.venv\Scripts\python.exe -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8002
+
+First-time backend setup (once):
+
+cd backend
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+The backend must listen on port 8002 only.
+
+--------------------------------------------------------------------
+FRONTEND STARTUP COMMAND
+--------------------------------------------------------------------
+
+cd frontend
+npm run dev -- --host 127.0.0.1 --port 5175 --strictPort
+
+First-time frontend setup (once):
+
+cd frontend
+npm install
+
+The frontend must listen on port 5175 only.
+Vite is configured with strictPort so it will not silently switch ports.
+
+--------------------------------------------------------------------
+CONFIGURATION THAT MATCHES THIS GUIDE
+--------------------------------------------------------------------
+
+frontend/vite.config.ts
+  server.port = 5175
+  server.strictPort = true
+
+frontend/package.json
+  "dev": "vite --port 5175 --strictPort"
+
+frontend/.env
+  VITE_API_URL=http://127.0.0.1:8002
+
+frontend/src/services/api.ts
+  default API base URL = http://127.0.0.1:8002
+
+backend/.env
+  BACKEND_PORT=8002
+  API_URL=http://127.0.0.1:8002
+  CORS_ORIGINS=http://localhost:5175
+
+backend/app/config/settings.py
+  frontend_port = 5175
+  backend_port = 8002
+  api_url = http://127.0.0.1:8002
+  cors_origins = http://localhost:5175
+
+--------------------------------------------------------------------
+NOTES
+--------------------------------------------------------------------
+
+- Start the backend before the frontend.
+- If port 5175 or 8002 is already in use, free that port. Do not change this application's port.
+- Ports 5173, 5174, 8000, and 8001 are reserved for other projects and must not be used here.

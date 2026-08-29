@@ -1,0 +1,4 @@
+crop,temperature,humidity,soil_moisture,rainfall,crop_age_days
+Rice,29.5,74,52,4.2,60
+Tomato,31.0,81,46,6.1,40
+Maize,27.2,58,41,2.0,70

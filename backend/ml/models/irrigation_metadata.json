@@ -1,0 +1,117 @@
+{
+  "name": "irrigation_model",
+  "features": [
+    "crop",
+    "crop_age_days",
+    "temperature",
+    "humidity",
+    "rainfall",
+    "soil_moisture",
+    "soil_type",
+    "farm_area",
+    "irrigation_amount",
+    "expected_rainfall",
+    "wind_speed",
+    "evapotranspiration"
+  ],
+  "categorical": [
+    "crop",
+    "soil_type"
+  ],
+  "numeric": [
+    "crop_age_days",
+    "temperature",
+    "humidity",
+    "rainfall",
+    "soil_moisture",
+    "farm_area",
+    "irrigation_amount",
+    "expected_rainfall",
+    "wind_speed",
+    "evapotranspiration"
+  ],
+  "target": "irrigation_required_mm",
+  "feature_importances_top": [
+    {
+      "feature": "num__evapotranspiration",
+      "importance": 0.3638234345262918
+    },
+    {
+      "feature": "num__soil_moisture",
+      "importance": 0.28131494360655074
+    },
+    {
+      "feature": "num__rainfall",
+      "importance": 0.11871340302817016
+    },
+    {
+      "feature": "num__farm_area",
+      "importance": 0.060242674355550016
+    },
+    {
+      "feature": "num__irrigation_amount",
+      "importance": 0.04776434805474781
+    },
+    {
+      "feature": "num__temperature",
+      "importance": 0.02307884595966802
+    },
+    {
+      "feature": "num__expected_rainfall",
+      "importance": 0.02040195472701456
+    },
+    {
+      "feature": "num__crop_age_days",
+      "importance": 0.014745211646805817
+    },
+    {
+      "feature": "num__humidity",
+      "importance": 0.014099746034042892
+    },
+    {
+      "feature": "num__wind_speed",
+      "importance": 0.01185873360542599
+    },
+    {
+      "feature": "cat__crop_Cotton",
+      "importance": 0.009346191721970237
+    },
+    {
+      "feature": "cat__soil_type_Clay Loam",
+      "importance": 0.006876536306207619
+    },
+    {
+      "feature": "cat__soil_type_Clay",
+      "importance": 0.004231189882391663
+    },
+    {
+      "feature": "cat__crop_Tomato",
+      "importance": 0.0037183609392893997
+    },
+    {
+      "feature": "cat__crop_Maize",
+      "importance": 0.003332742356702976
+    },
+    {
+      "feature": "cat__crop_Chilli",
+      "importance": 0.0031364399272914775
+    },
+    {
+      "feature": "cat__crop_Wheat",
+      "importance": 0.0030344408356959237
+    },
+    {
+      "feature": "cat__crop_Rice",
+      "importance": 0.002889214752088559
+    },
+    {
+      "feature": "cat__soil_type_Sandy Loam",
+      "importance": 0.0023587319350706335
+    },
+    {
+      "feature": "cat__soil_type_Loam",
+      "importance": 0.0009556978211050991
+    }
+  ],
+  "disclaimer": "Model-based irrigation estimate. Does not replace agronomic advice."
+}

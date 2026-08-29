@@ -1,0 +1,120 @@
+{
+  "name": "yield_model",
+  "features": [
+    "crop",
+    "farm_area",
+    "crop_age_days",
+    "temperature",
+    "rainfall",
+    "soil_moisture",
+    "soil_ph",
+    "soil_nitrogen",
+    "soil_phosphorus",
+    "soil_potassium",
+    "disease_probability",
+    "irrigation_amount",
+    "previous_yield"
+  ],
+  "categorical": [
+    "crop"
+  ],
+  "numeric": [
+    "farm_area",
+    "crop_age_days",
+    "temperature",
+    "rainfall",
+    "soil_moisture",
+    "soil_ph",
+    "soil_nitrogen",
+    "soil_phosphorus",
+    "soil_potassium",
+    "disease_probability",
+    "irrigation_amount",
+    "previous_yield"
+  ],
+  "target": "yield_tons_per_hectare",
+  "residual_p80": 0.4021989437183171,
+  "feature_importances_top": [
+    {
+      "feature": "num__previous_yield",
+      "importance": 0.8310604588393811
+    },
+    {
+      "feature": "cat__crop_Sugarcane",
+      "importance": 0.09548934583330154
+    },
+    {
+      "feature": "num__farm_area",
+      "importance": 0.04113353642439388
+    },
+    {
+      "feature": "num__crop_age_days",
+      "importance": 0.009032837092614564
+    },
+    {
+      "feature": "cat__crop_Tomato",
+      "importance": 0.006526892369144889
+    },
+    {
+      "feature": "num__temperature",
+      "importance": 0.004248252134789065
+    },
+    {
+      "feature": "num__soil_moisture",
+      "importance": 0.0036979476765534192
+    },
+    {
+      "feature": "num__soil_ph",
+      "importance": 0.00214529947491313
+    },
+    {
+      "feature": "num__disease_probability",
+      "importance": 0.0016317772784979184
+    },
+    {
+      "feature": "num__soil_phosphorus",
+      "importance": 0.0010961118730834069
+    },
+    {
+      "feature": "num__soil_nitrogen",
+      "importance": 0.0010696583147330174
+    },
+    {
+      "feature": "num__irrigation_amount",
+      "importance": 0.0010627219221166068
+    },
+    {
+      "feature": "num__soil_potassium",
+      "importance": 0.0009567032589938076
+    },
+    {
+      "feature": "num__rainfall",
+      "importance": 0.0006496706572136098
+    },
+    {
+      "feature": "cat__crop_Rice",
+      "importance": 0.00010609410376364562
+    },
+    {
+      "feature": "cat__crop_Wheat",
+      "importance": 9.135390833833505e-05
+    },
+    {
+      "feature": "cat__crop_Maize",
+      "importance": 1.0995008508561658e-06
+    },
+    {
+      "feature": "cat__crop_Cotton",
+      "importance": 1.7635608565283244e-07
+    },
+    {
+      "feature": "cat__crop_Groundnut",
+      "importance": 6.298123158952351e-08
+    },
+    {
+      "feature": "cat__crop_Chilli",
+      "importance": 0.0
+    }
+  ],
+  "disclaimer": "Predicted yield on synthetic demonstration data. Not a field-validated forecast."
+}

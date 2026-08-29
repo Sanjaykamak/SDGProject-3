@@ -1,0 +1,15 @@
+{
+  "task": "yield_regression",
+  "algorithm": "RandomForestRegressor",
+  "unit": "tonnes_per_hectare",
+  "n_samples": 6480,
+  "n_train": 5184,
+  "n_test": 1296,
+  "mae": 0.3607836564400754,
+  "rmse": 0.9769501359110268,
+  "r2": 0.9835983153131443,
+  "residual_p80": 0.4021989437183171,
+  "range_method": "Expected range is predicted yield \u00b1 80th-percentile absolute residual from the held-out synthetic test set (not a statistical confidence interval).",
+  "evaluation_note": "Evaluation performed on synthetic demonstration data.",
+  "trained_at": "2026-08-29T15:51:53+00:00"
+}

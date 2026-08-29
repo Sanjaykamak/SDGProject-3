@@ -1,0 +1,41 @@
+{
+  "name": "AI CropGuard Synthetic Demonstration Dataset",
+  "label": "SYNTHETIC DEMONSTRATION DATA",
+  "records": 6480,
+  "columns": 29,
+  "farms": 18,
+  "crops": [
+    "Chilli",
+    "Cotton",
+    "Groundnut",
+    "Maize",
+    "Rice",
+    "Sugarcane",
+    "Tomato",
+    "Wheat"
+  ],
+  "locations": [
+    "Adilabad",
+    "Jagtial",
+    "Kamareddy",
+    "Karimnagar",
+    "Khammam",
+    "Mahbubnagar",
+    "Mancherial",
+    "Medak",
+    "Nalgonda",
+    "Nizamabad",
+    "Peddapalli",
+    "Rangareddy",
+    "Sangareddy",
+    "Siddipet",
+    "Suryapet",
+    "Vikarabad",
+    "Warangal"
+  ],
+  "date_start": "2025-09-01T00:00:00",
+  "date_end": "2026-08-26T00:00:00",
+  "missing_values": 0,
+  "disclaimer": "Synthetic demonstration data generated for academic/research use. Not government, survey, sensor, or farm-reported data.",
+  "generated_at": "2026-08-29T15:51:48Z"
+}
